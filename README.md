@@ -207,7 +207,7 @@ Sede Quito, Ecuador
 
 ## 👨‍🏫 Tutor Académico
 
-* **Dr. Diego Fernando Vallejo Huanga**  
+* **Ing. Diego Fernando Vallejo Huanga, MSc.**  
   *Docente Investigador — Universidad Politécnica Salesiana*
 
 ---
